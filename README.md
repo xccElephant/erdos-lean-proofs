@@ -1,5 +1,9 @@
 # Erdős Lean 4 Proofs
 
+**Author:** Chucheng Xiang (`xcc2020@mail.ustc.edu.cn`, ORCID: [`0009-0000-3310-5528`](https://orcid.org/0009-0000-3310-5528))  
+**Zenodo DOI:** [`10.5281/zenodo.25005460`](https://doi.org/10.5281/zenodo.25005460) (Concept DOI: [`10.5281/zenodo.25005459`](https://doi.org/10.5281/zenodo.25005459), [Record `25005460`](https://zenodo.org/records/25005460))  
+**Release:** [`v1.0.0`](https://github.com/xccElephant/erdos-lean-proofs/releases/tag/v1.0.0)
+
 Standalone, machine-checked Lean 4 + Mathlib formalizations of five Erdős problem variants from [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures), verified and registered on the [Palomar Mathematical Formalization Registry](https://palomar-registry.org/).
 
 Each top-level directory is a self-contained Lake project preserving the exact `.lean` source files, `comparator.json`, `formalization.yaml`, `lakefile.toml`, `lake-manifest.json`, and `lean-toolchain` verified by Palomar (`trust: high`, checked with Lean's kernel, `nanoda`, and `con-ron`, using only `[propext, Classical.choice, Quot.sound]`).

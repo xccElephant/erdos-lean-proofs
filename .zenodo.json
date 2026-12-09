@@ -1,0 +1,39 @@
+{
+  "title": "Erdos Lean 4 Proofs: Machine-Checked Formalizations of Five Erdos Problem Variants (#162, #831, #891, #1085, #1087)",
+  "upload_type": "software",
+  "publication_date": "2026-12-09",
+  "creators": [
+    {
+      "name": "Xiang, Chucheng",
+      "orcid": "0009-0000-3310-5528"
+    }
+  ],
+  "description": "Standalone, machine-checked Lean 4 + Mathlib formalizations of five Erdos problem variants from google-deepmind/formal-conjectures (PRs #8599, #8600, #8601, #8602, #8672, all merged), independently verified and registered on the Palomar Mathematical Formalization Registry (trust: high; checked by Lean's kernel, nanoda, and con-ron using strictly [propext, Classical.choice, Quot.sound]): Erdos #162 (PALOMAR-2026-11-28-000062), Erdos #831 (PALOMAR-2026-11-28-000079), Erdos #891 (PALOMAR-2026-11-28-000061), Erdos #1085 (PALOMAR-2026-11-28-000059), and Erdos #1087 (PALOMAR-2026-11-28-000064).",
+  "keywords": [
+    "Erdos problems",
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "combinatorics",
+    "number theory",
+    "discrete geometry",
+    "Palomar Registry"
+  ],
+  "license": "apache-2.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/xccElephant/erdos-lean-proofs",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/google-deepmind/formal-conjectures",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "All five Lake projects reproduce the upstream definitions and theorem signatures from google-deepmind/formal-conjectures verbatim and are registered on Palomar with zero sorry, zero native_decide, and strictly standard axioms [propext, Classical.choice, Quot.sound]."
+}

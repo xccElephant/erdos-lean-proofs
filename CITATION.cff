@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these Lean 4 formalizations of Erdős problem variants, please cite this work as below."
+type: software
+title: "Erdős Lean 4 Proofs: Machine-Checked Formalizations of Five Erdős Problem Variants (#162, #831, #891, #1085, #1087)"
+version: 1.0.0
+date-released: 2026-12-09
+doi: "10.5281/zenodo.25005460"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25005460"
+    description: "Zenodo v1.0.0 Version DOI"
+  - type: doi
+    value: "10.5281/zenodo.25005459"
+    description: "Zenodo Concept DOI (all versions)"
+license: Apache-2.0
+repository-code: "https://github.com/xccElephant/erdos-lean-proofs"
+authors:
+  - family-names: Xiang
+    given-names: Chucheng
+    email: xcc2020@mail.ustc.edu.cn
+    orcid: "0009-0000-3310-5528"
+keywords:
+  - Erdos problems
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - combinatorics
+  - number theory
+  - discrete geometry
+  - Palomar Registry
